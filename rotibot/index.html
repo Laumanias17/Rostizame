@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V22</title>
+<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V23</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#05090e;color:#dffcff;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .wrap{max-width:720px;margin:auto;min-height:100vh;padding:18px}.top{border-bottom:1px solid #2d6570;padding:10px 0 14px}
@@ -182,6 +182,9 @@ function answer(raw){
 
 
 
+ // V23 — defectos del libro
+ if(has('cuales son los problemas del libro','que problemas tiene el libro','que defectos tiene el libro','cuales son los defectos del libro','que tiene de malo rostizame','que tiene de malo el libro','cuales son sus puntos debiles','que le criticas al libro','que es lo peor del libro','por que es un mal libro')){lastTopic='';return 'Intrascendencia, pesimismo, sinsentido, apología al transhumanismo, insignificancia, vacuidad, estupidez.';}
+ if(has('tan malo es','es tan malo','tan malo es el libro','el libro es tan malo','es tan malo el libro','es realmente tan malo','tan malo te parece','tan malo te parecio','tan malo')){lastTopic='';return 'No. Tiene una excelente relación entre el peso y la cantidad de papel.';}
  // V22 — IA en la escritura
  if(has('este libro fue escrito con ia','el libro fue escrito con ia','fue escrito con ia','escrito con inteligencia artificial','escrito por ia','escrito por una ia','escrito con chatgpt','escribio el libro con ia','escribio el libro con inteligencia artificial','uso chatgpt para escribir','uso ia para escribir','uso inteligencia artificial para escribir','poemas fueron generados con ia','poemas escritos con ia','poemas generados por ia','escribiste el libro con ia','la autora uso ia','la autora uso chatgpt','escribio los poemas con ia')){lastTopic='';return 'No tiene tal pulsión de perfeccionamiento. Sigue siendo generación X.';}
  // V21 — música, gnosis, holgazanería, poesía y rostizar
