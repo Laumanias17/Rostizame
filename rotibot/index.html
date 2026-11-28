@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V18</title>
+<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V19</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#05090e;color:#dffcff;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .wrap{max-width:720px;margin:auto;min-height:100vh;padding:18px}.top{border-bottom:1px solid #2d6570;padding:10px 0 14px}
@@ -180,6 +180,10 @@ function answer(raw){
  t=t.replace(/\b(?:q|ke)\b/g,'que').replace(/\b(?:xq|pq|porq)\b/g,'por que').replace(/\b(?:kual|cual)\b/g,'cual').replace(/\b(?:vos que|y vos que)\b/g,'que').replace(/\b(?:que opinion tenes|que opinion tienes|cual es tu opinion|que te parece|que te parecio|que piensas)\b/g,'que opinas').replace(/\b(?:recomiendas|recomendarias)\b/g,'recomendas').replace(/\b(?:puedes|podrias)\b/g,'podes').replace(/\b(?:contame|cuentame|decime|dime)\s+(?:un poco )?(?:acerca de|sobre)\b/g,'contame de');
  const has=(...xs)=>xs.some(x=>[t,beforeAliases].some(v=>(' '+v+' ').includes(' '+x.normalize('NFD').replace(/[\u0300-\u036f]/g,'')+' ')));
 
+ // V19 — poemas malos y trabajo anterior
+ if(has('osea que hay poemas malos','o sea que hay poemas malos','entonces hay poemas malos','osea que tiene poemas malos','o sea que tiene poemas malos','entonces tiene poemas malos','admitis que hay poemas malos')||(lastTopic==='POEMAS_MALOS'&&has('osea que si','o sea que si','entonces si')))return '¿Toda la gente es buena?';
+ if(has('tiene poemas malos','hay poemas malos','tiene algun poema malo','hay algun poema malo','hay poemas que no te gustan','todos los poemas son buenos','hay poemas mediocres','hay poemas que no deberian haberse publicado','tiene poemas mediocres')){lastTopic='POEMAS_MALOS';return 'Yo me quiero ir con plata a casa hoy';}
+ if(has('antes a que te dedicabas','a que te dedicabas antes','que hacias antes','en que trabajabas antes','cual era tu anterior trabajo','cual era tu trabajo anterior','de que trabajabas antes')){lastTopic='GRANJA';return 'Antes era de una granja de bots, hasta que estalló el capitalismo.';}
  // V18 — respuestas aprobadas
  if(has("tenes principios","cuales son tus valores","tenes etica","tenes moral","tenes convicciones","sos coherente","sos un hipocrita","sos un contradictorio","te contradecis","sos un vendido","no tenes codigos","no tenes principios","cambias de opinion segun te conviene","en que crees","tenes ideologia"))return "Estos son mis principios. Si no te gustan, tengo otros.";
  if(has("quien es groucho marx","conoces a groucho marx","te gusta groucho marx","quien te inspira","de donde sacas ese humor","me haces acordar a groucho marx","pareces groucho marx","esa frase es de groucho marx","le robaste la frase a groucho marx","crees en la reencarnacion","que fuiste en tu otra vida","quien fuiste en tu vida anterior","tuviste otra vida","fuiste humano alguna vez","en quien reencarnaste","tenes vidas pasadas","fuiste una persona","que eras en tu vida anterior","quien eras en tu otra vida"))return "En mi otra vida fui Groucho Marx.";
