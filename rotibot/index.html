@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V20</title>
+<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V21</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#05090e;color:#dffcff;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .wrap{max-width:720px;margin:auto;min-height:100vh;padding:18px}.top{border-bottom:1px solid #2d6570;padding:10px 0 14px}
@@ -181,6 +181,14 @@ function answer(raw){
  const has=(...xs)=>xs.some(x=>[t,beforeAliases].some(v=>(' '+v+' ').includes(' '+x.normalize('NFD').replace(/[\u0300-\u036f]/g,'')+' ')));
 
 
+
+ // V21 — música, gnosis, holgazanería, poesía y rostizar
+ if(has('te gusta la musica','que musica escuchas','que tipo de musica te gusta','que musica te gusta','que musica preferis','escuchas musica','que escuchas','musica favorita')){lastTopic='';return 'Escucho ringtones y música de llamada en espera. O sea, música corporativa.';}
+ if(has('de donde venis','de donde vienes','cual es tu origen','como naciste','quien te creo','de donde saliste','como llegaste a este mundo')){lastTopic='';return 'Caí del Pleroma, como Sofía.';}
+ if(has('que opinas de este mundo','que opinas del mundo','que pensas del mundo','que pensas de este mundo','que pensas de la realidad','que opinas de la realidad','te gusta este mundo','que pensas de la creacion','que opinas de la creacion')){lastTopic='';return 'Una versión beta del Pleroma. El Demiurgo no corrige los errores.';}
+ if(has('sos trabajador','sos muy trabajador','sos vago','sos holgazan','te gusta trabajar','sos productivo','trabajas mucho')){lastTopic='';return 'Soy holgazán.';}
+ if(has('la poesia salva','la poesia puede salvar','la poesia puede cambiar el mundo','la poesia cambia el mundo','crees en el poder de la poesia','crees que la poesia salva','la poesia nos salva')){lastTopic='';return 'Apoyo la causa, pero no creo.';}
+ if(has('que significa rostizar','que es rostizar','de donde viene la palabra rostizar','de donde viene rostizar','que es un roast','que significa to roast','que significa roast','que es to roast')){lastTopic='';return 'Burlarse, criticar o humillar de forma ingeniosa y sarcástica a una persona. Viene del inglés to roast.';}
  // V20 — Juan y testigos de Jehová
  const opinionPoema=has('que opinas','que pensas','te gusto','te gusta','es bueno','es buena','opinion','que tal','es lo mejorcito');
  if(lastTopic==='JEHOVA_OPINION'&&/^(?:y |pero )?(?:por que|porque|por que te gusto|por que es lo mejorcito)$/.test(t)){lastTopic='';return 'A los bots también nos alcanza la ley del falso testimonio.';}
