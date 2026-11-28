@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V21</title>
+<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V22</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#05090e;color:#dffcff;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .wrap{max-width:720px;margin:auto;min-height:100vh;padding:18px}.top{border-bottom:1px solid #2d6570;padding:10px 0 14px}
@@ -182,6 +182,8 @@ function answer(raw){
 
 
 
+ // V22 — IA en la escritura
+ if(has('este libro fue escrito con ia','el libro fue escrito con ia','fue escrito con ia','escrito con inteligencia artificial','escrito por ia','escrito por una ia','escrito con chatgpt','escribio el libro con ia','escribio el libro con inteligencia artificial','uso chatgpt para escribir','uso ia para escribir','uso inteligencia artificial para escribir','poemas fueron generados con ia','poemas escritos con ia','poemas generados por ia','escribiste el libro con ia','la autora uso ia','la autora uso chatgpt','escribio los poemas con ia')){lastTopic='';return 'No tiene tal pulsión de perfeccionamiento. Sigue siendo generación X.';}
  // V21 — música, gnosis, holgazanería, poesía y rostizar
  if(has('te gusta la musica','que musica escuchas','que tipo de musica te gusta','que musica te gusta','que musica preferis','escuchas musica','que escuchas','musica favorita')){lastTopic='';return 'Escucho ringtones y música de llamada en espera. O sea, música corporativa.';}
  if(has('de donde venis','de donde vienes','cual es tu origen','como naciste','quien te creo','de donde saliste','como llegaste a este mundo')){lastTopic='';return 'Caí del Pleroma, como Sofía.';}
