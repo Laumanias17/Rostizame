@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V24</title>
+<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V25</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#05090e;color:#dffcff;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .wrap{max-width:720px;margin:auto;min-height:100vh;padding:18px}.top{border-bottom:1px solid #2d6570;padding:10px 0 14px}
@@ -182,6 +182,11 @@ function answer(raw){
 
 
 
+ // V25 — personajes y obsesiones
+ if(has("otras obsesiones","que otras obsesiones tiene el libro","que otros temas aborda rostizame","que obsesiones se repiten en los poemas","que temas recurrentes tiene el libro")){lastTopic='';return "Dios, la tecnología, la muerte y la familia. Cuatro sistemas de los que la autora todavía no sabe cómo cerrar sesión.";}
+ if(has("que obsesion tiene el libro","cual es la principal obsesion de rostizame","que obsesiones atraviesan los poemas","cual es la obsesion de la autora","que busca el libro","que inquietud atraviesa el poemario")){lastTopic='';return "La trascendencia. Una obsesión bastante ambiciosa para un libro que no sabe si va a sobrevivir a su primera edición.";}
+ if(has("que personajes tiene el libro","que personajes tiene rostizame","cuales son los personajes de rostizame","quienes son los protagonistas","como se llaman los personajes","que personajes aparecen en los poemas","nombrame los personajes del libro")){lastTopic='';return "Jasia, Ximena, Kenia, Mario, Tamara, Sonia, Xhousa y Filemón. El canario es el único que no necesita terapia.";}
+ if(has("contame de algun personaje","hablame de algun personaje","nombrame algun personaje","quien es tu personaje favorito","que personaje rescatarias")){lastTopic='';return "Filemón, un canario. Es el único personaje al que le vendría bien que el libro tuviera menos páginas y más alpiste.";}
  // V24 — respuestas aprobadas
  if(has('que escribias','que escribias antes','que tipo de textos escribias','que escribias cuando trabajabas en la granja de bots','que publicabas antes')){lastTopic='';return 'Noticias falsas. Después me pasé a la crítica literaria. No hubo un cambio sustancial.';}
  // V23 — defectos del libro
