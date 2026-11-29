@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V29</title>
+<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V30</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#05090e;color:#dffcff;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .wrap{max-width:720px;margin:auto;min-height:100vh;padding:18px}.top{border-bottom:1px solid #2d6570;padding:10px 0 14px}
@@ -182,6 +182,8 @@ function answer(raw){
 
 
 
+ // V30 — precio del libro
+ if(has('te parece caro el libro','te parece caro','es caro el libro','el libro es caro','es caro','que opinas del precio','vale lo que cuesta','te parece caro rostizame')){lastTopic='';return 'Son tres kilos de pata muslo.';}
  // V29 — videojuegos
  if(has('cuantos juegos tiene','cuantos juegos hay','cuantos videojuegos incluye el libro','cuantos videojuegos tiene','cuantos juegos incluye','cuantos juegos trae')){lastTopic='JUEGOS';return 'Tres. La autora tomó algunas precauciones por si la poesía no funcionaba.';}
  if(has('de que tratan los juegos','de que se tratan los juegos','en que consisten los juegos','que hay que hacer en los juegos','de que tratan los videojuegos','cuales son los juegos')){lastTopic='JUEGOS';return 'De interceptar palabras, alimentar a un canario y experimentar la censura. Tres actividades considerablemente más productivas que escribir poesía.';}
