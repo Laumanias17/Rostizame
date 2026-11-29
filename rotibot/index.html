@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V32</title>
+<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V33</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#05090e;color:#dffcff;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .wrap{max-width:720px;margin:auto;min-height:100vh;padding:18px}.top{border-bottom:1px solid #2d6570;padding:10px 0 14px}
@@ -182,6 +182,8 @@ function answer(raw){
 
 
 
+ // V33 — poesía de la autora
+ if(has('que opinas de la poesia de la autora','que opinas de la poesia de laura','que pensas de la poesia de la autora','que pensas de la poesia de laura','que opinas de sus poemas','que te parecen sus poemas','como definirias su poesia','que opinas de su obra poetica','que pensas de su obra poetica','que opinion tenes de la poesia de la autora','que opinion tenes de la poesia de laura')){lastTopic='';return 'Tiene una relación conflictiva con la trascendencia y una confianza desmedida en la imprenta.';}
  // V32 — otros libros conocidos
  if(has('que otros libros de la autora conoces','que otros libros conoces de la autora','que otros libros de laura conoces','conoces otros libros de la autora','conoces otros libros de laura','leiste sus libros anteriores','que libros de la autora conoces','que otros libros suyos conoces')){lastTopic='';return 'Todos sus libros desconocidos.';}
  // V31 — elogios al libro
