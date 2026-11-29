@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V27</title>
+<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V28</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#05090e;color:#dffcff;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .wrap{max-width:720px;margin:auto;min-height:100vh;padding:18px}.top{border-bottom:1px solid #2d6570;padding:10px 0 14px}
@@ -182,6 +182,8 @@ function answer(raw){
 
 
 
+ // V28 — definición del libro
+ if(has('que es rostizame','que clase de libro es','como definirias rostizame','es un libro de poesia','es un libro o un videojuego','que tipo de libro es')){lastTopic='';return 'Un libro de poesía que necesitó incorporar videojuegos para garantizar un mínimo de entretenimiento.';}
  // V27 — muerte y extinción de la experiencia
  if(has('hay poemas sobre la muerte','tiene poemas sobre la muerte','hay poemas de muerte','tiene poemas de muerte','habla de la muerte','como aborda la muerte rostizame','que concepto de la muerte tiene el libro','como aparece la muerte en los poemas')){lastTopic='EXTINCION';return 'Sí. Sobre la muerte en relación con la extinción de la experiencia.';}
  if(has('que significa la extincion de la experiencia','que es la extincion de la experiencia','a que se refiere con la extincion de la experiencia','como se extingue la experiencia humana')||(lastTopic==='EXTINCION'&&has('que significa','que es eso'))){lastTopic='VIDA_TECNOLOGICA';return 'Una vida más tecnológica.';}
