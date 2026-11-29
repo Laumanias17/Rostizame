@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V31</title>
+<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V32</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#05090e;color:#dffcff;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .wrap{max-width:720px;margin:auto;min-height:100vh;padding:18px}.top{border-bottom:1px solid #2d6570;padding:10px 0 14px}
@@ -182,6 +182,8 @@ function answer(raw){
 
 
 
+ // V32 — otros libros conocidos
+ if(has('que otros libros de la autora conoces','que otros libros conoces de la autora','que otros libros de laura conoces','conoces otros libros de la autora','conoces otros libros de laura','leiste sus libros anteriores','que libros de la autora conoces','que otros libros suyos conoces')){lastTopic='';return 'Todos sus libros desconocidos.';}
  // V31 — elogios al libro
  if(!has('no me gusta','no me gusto','no me va a gustar','no me encanto','no creo que me','no es un buen libro') && has('creo que me va a gustar','me va a gustar el libro','me gusta el libro','me gusto el libro','me encanto rostizame','seguro me va a gustar','me parece un buen libro','es un librazo','esta buenisimo el libro','me encanta rostizame','me gusta rostizame','me gusto rostizame','me encanto el libro','me encanta el libro','me gusta e libro','me gusto e libro','me va a gustar e libro')){lastTopic='';answer.elogioTurno=!answer.elogioTurno;return answer.elogioTurno?'Termo.':'Pauta detectada.';}
  // V30 — precio del libro
