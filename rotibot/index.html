@@ -182,6 +182,10 @@ function answer(raw){
 
 
 
+ // V34 — presentación: cerveza, brindis y editorial
+ if(has('que pasa si la cerveza se enfria','y si se enfria la cerveza','y si se calienta la cerveza','que pasa si se calienta la cerveza','la cerveza esta fria','que pasa con la cerveza','que pasa si se enfria la cerveza')){lastTopic='';return 'Me preocupa más que se enfríen las ventas. Cobro el 3%.';}
+ if(has('va a haber brindis','habra brindis','hay brindis','vamos a brindar','por que brindamos','por que vamos a brindar','vas a brindar','brindamos por la autora','brindamos por rostizame','hacemos un brindis')){lastTopic='';return 'Por el libro no sé. Por el 3%, seguro.';}
+ if(has('que opinas de la editorial','que pensas de la editorial','te gusta buena vista','que te parece la editorial','que pensas de buena vista','que opinas de buena vista','que te parece buena vista')){lastTopic='';return 'Buena Vista. Lo único decente de todo este emprendimiento.';}
  // V33 — poesía de la autora
  if(has('que opinas de la poesia de la autora','que opinas de la poesia de laura','que pensas de la poesia de la autora','que pensas de la poesia de laura','que opinas de sus poemas','que te parecen sus poemas','como definirias su poesia','que opinas de su obra poetica','que pensas de su obra poetica','que opinion tenes de la poesia de la autora','que opinion tenes de la poesia de laura')){lastTopic='';return 'Tiene una relación conflictiva con la trascendencia y una confianza desmedida en la imprenta.';}
  // V32 — otros libros conocidos
