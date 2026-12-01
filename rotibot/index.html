@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V37</title>
+<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V38</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#05090e;color:#dffcff;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .wrap{max-width:720px;margin:auto;min-height:100vh;padding:18px}.top{border-bottom:1px solid #2d6570;padding:10px 0 14px}
@@ -182,8 +182,10 @@ function answer(raw){
 
 
 
+ // V38 — repreguntas de precio
+ if(has('pero cuanto es en plata','cuanto es en pesos','cuanto seria','me decis el precio','cuanto tengo que pagar','y eso cuanto es','cuanto es en plata','cuanto seria en pesos','pero cuanto sale','pero cuanto cuesta','cuanto es eso en pesos')||(lastTopic==='PRECIO'&&has('cuanto','me estas hablando en serio'))){lastTopic='';return '¿A cuánto está el dólar hoy?';}
  // V37 — precio: variantes aprobadas
- if(has('cuanto sale el libro','cuanto cuesta el libro','cuanto vale el libro','cuanto vale','que precio tiene','cuanto sale rostizame','cuanto cuesta rostizame','cuanto vale rostizame','precio del libro','precio de rostizame','cuanto cuesta','cuanto sale')){lastTopic='';return 'Son tres kilos de pata muslo.';}
+ if(has('cuanto sale el libro','cuanto cuesta el libro','cuanto vale el libro','cuanto vale','que precio tiene','cuanto sale rostizame','cuanto cuesta rostizame','cuanto vale rostizame','precio del libro','precio de rostizame','cuanto cuesta','cuanto sale')){lastTopic='PRECIO';return 'Son tres kilos de pata muslo.';}
  // V35 — edición
  if(has('que opinas de la edicion','que pensas de la edicion','que te parece la edicion','te gusta la edicion','te gusta como esta editado el libro','que opinas de la edicion del libro','opinion sobre la edicion')){lastTopic='';return 'Las opiniones monetizan.';}
  if(has('cuanto monetizan','cuanto monetizas','cuanto monetizan las opiniones','cuanto monetiza una opinion','cuanto monetizan tus opiniones')){lastTopic='';return 'El 3%. No confundas crítica literaria con voluntariado.';}
@@ -198,7 +200,7 @@ function answer(raw){
  // V31 — elogios al libro
  if(!has('no me gusta','no me gusto','no me va a gustar','no me encanto','no creo que me','no es un buen libro') && has('creo que me va a gustar','me va a gustar el libro','me gusta el libro','me gusto el libro','me encanto rostizame','seguro me va a gustar','me parece un buen libro','es un librazo','esta buenisimo el libro','me encanta rostizame','me gusta rostizame','me gusto rostizame','me encanto el libro','me encanta el libro','me gusta e libro','me gusto e libro','me va a gustar e libro')){lastTopic='';answer.elogioTurno=!answer.elogioTurno;return answer.elogioTurno?'Termo.':'Pauta detectada.';}
  // V30 — precio del libro
- if(has('te parece caro el libro','te parece caro','es caro el libro','el libro es caro','es caro','que opinas del precio','vale lo que cuesta','te parece caro rostizame')){lastTopic='';return 'Son tres kilos de pata muslo.';}
+ if(has('te parece caro el libro','te parece caro','es caro el libro','el libro es caro','es caro','que opinas del precio','vale lo que cuesta','te parece caro rostizame')){lastTopic='PRECIO';return 'Son tres kilos de pata muslo.';}
  // V29 — videojuegos
  if(has('cuantos juegos tiene','cuantos juegos hay','cuantos videojuegos incluye el libro','cuantos videojuegos tiene','cuantos juegos incluye','cuantos juegos trae')){lastTopic='JUEGOS';return 'Tres. La autora tomó algunas precauciones por si la poesía no funcionaba.';}
  if(has('de que tratan los juegos','de que se tratan los juegos','en que consisten los juegos','que hay que hacer en los juegos','de que tratan los videojuegos','cuales son los juegos')){lastTopic='JUEGOS';return 'De interceptar palabras, alimentar a un canario y experimentar la censura. Tres actividades considerablemente más productivas que escribir poesía.';}
