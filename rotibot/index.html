@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V38</title>
+<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V39</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#05090e;color:#dffcff;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .wrap{max-width:720px;margin:auto;min-height:100vh;padding:18px}.top{border-bottom:1px solid #2d6570;padding:10px 0 14px}
@@ -182,6 +182,8 @@ function answer(raw){
 
 
 
+ // V39 — dólar
+ if(has('a cuanto esta el dolar hoy','a cuanto esta el dolar','cuanto esta el dolar','cuanto vale el dolar','cuanto cotiza el dolar','cuanto sale el dolar','cotizacion del dolar')){lastTopic='';return '¿El blue, el oficial o el que se inventó la autora para justificar el precio del libro?';}
  // V38 — repreguntas de precio
  if(has('pero cuanto es en plata','cuanto es en pesos','cuanto seria','me decis el precio','cuanto tengo que pagar','y eso cuanto es','cuanto es en plata','cuanto seria en pesos','pero cuanto sale','pero cuanto cuesta','cuanto es eso en pesos')||(lastTopic==='PRECIO'&&has('cuanto','me estas hablando en serio'))){lastTopic='';return '¿A cuánto está el dólar hoy?';}
  // V37 — precio: variantes aprobadas
