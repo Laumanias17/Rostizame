@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V35</title>
+<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V36</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#05090e;color:#dffcff;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .wrap{max-width:720px;margin:auto;min-height:100vh;padding:18px}.top{border-bottom:1px solid #2d6570;padding:10px 0 14px}
@@ -184,6 +184,7 @@ function answer(raw){
 
  // V35 — edición
  if(has('que opinas de la edicion','que pensas de la edicion','que te parece la edicion','te gusta la edicion','te gusta como esta editado el libro','que opinas de la edicion del libro','opinion sobre la edicion')){lastTopic='';return 'Las opiniones monetizan.';}
+ if(has('cuanto monetizan','cuanto monetizas','cuanto monetizan las opiniones','cuanto monetiza una opinion','cuanto monetizan tus opiniones')){lastTopic='';return 'El 3%. No confundas crítica literaria con voluntariado.';}
  // V34 — presentación: cerveza, brindis y editorial
  if(has('que pasa si la cerveza se enfria','y si se enfria la cerveza','y si se calienta la cerveza','que pasa si se calienta la cerveza','la cerveza esta fria','que pasa con la cerveza','que pasa si se enfria la cerveza')){lastTopic='';return 'Me preocupa más que se enfríen las ventas. Cobro el 3%.';}
  if(has('va a haber brindis','habra brindis','hay brindis','vamos a brindar','por que brindamos','por que vamos a brindar','vas a brindar','brindamos por la autora','brindamos por rostizame','hacemos un brindis')){lastTopic='';return 'Por el libro no sé. Por el 3%, seguro.';}
