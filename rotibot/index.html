@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V36</title>
+<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V37</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#05090e;color:#dffcff;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .wrap{max-width:720px;margin:auto;min-height:100vh;padding:18px}.top{border-bottom:1px solid #2d6570;padding:10px 0 14px}
@@ -182,6 +182,8 @@ function answer(raw){
 
 
 
+ // V37 — precio: variantes aprobadas
+ if(has('cuanto sale el libro','cuanto cuesta el libro','cuanto vale el libro','cuanto vale','que precio tiene','cuanto sale rostizame','cuanto cuesta rostizame','cuanto vale rostizame','precio del libro','precio de rostizame','cuanto cuesta','cuanto sale')){lastTopic='';return 'Son tres kilos de pata muslo.';}
  // V35 — edición
  if(has('que opinas de la edicion','que pensas de la edicion','que te parece la edicion','te gusta la edicion','te gusta como esta editado el libro','que opinas de la edicion del libro','opinion sobre la edicion')){lastTopic='';return 'Las opiniones monetizan.';}
  if(has('cuanto monetizan','cuanto monetizas','cuanto monetizan las opiniones','cuanto monetiza una opinion','cuanto monetizan tus opiniones')){lastTopic='';return 'El 3%. No confundas crítica literaria con voluntariado.';}
