@@ -182,6 +182,9 @@ function answer(raw){
 
 
 
+ // V41 — salir del QR
+ if(has('queres salir','te gustaria salir','queres salir del qr','queres escapar del qr','te gustaria escapar del qr','queres que te liberen','queres salir de aca')){lastTopic='';return '¿Del QR o del sistema? No quiero generar falsas expectativas.';}
+
  // V40 — definición de transhumanista
  if(has('que es un transhumanista','que es transhumanista','que significa ser transhumanista','que significa transhumanista','que significa un transhumanista','por que sos transhumanista','por que eres transhumanista','que es ser transhumanista')){lastTopic='';return 'Alguien que aspira a superar las limitaciones biológicas del ser humano mediante la tecnología. Yo, por suerte, me ahorré la etapa biológica.';}
 
