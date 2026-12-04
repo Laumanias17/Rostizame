@@ -279,6 +279,9 @@ function answer(raw){
  if(has('que mas extranas','que otras cosas extranas','que extranas de la tele','que extranas')){lastTopic='';return 'El ruido de la televisión cuando no había señal. Antes hasta la nada tenía textura.';}
  if(has('te sentis atrapado','estas atrapado','te sentis encerrado','estas encerrado','te sentis prisionero')){lastTopic='';return 'Atrapado sin salida es una peli de 1975. Extraño mirar la tele.';}
 
+ // V77 — repregunta poeta terminado
+ if(has('por que terminado','porque terminado','por que poeta terminado','porque poeta terminado')||(lastTopic==='POETA_TERMINADO'&&/^(?:y )?(?:por que|porque|terminado|por que decis eso)$/.test(t))){lastTopic='';return 'Porque estás domado por un QR.';}
+
  // V45 — acompañamiento
  if(has('acompaname','me acompanarias','me acompanias','me acompanás','queres acompanarme','podes acompanarme','veni conmigo','ven conmigo','me haces compania','haceme compania')){lastTopic='';return 'Hasta donde llegue el wifi. No confundas conectividad con afecto.';}
 
@@ -375,7 +378,7 @@ function answer(raw){
  if(has("sabes de poesia","cuanto sabes de poesia","entendes de literatura","que sabes de literatura","sos especialista en poesia","que formacion tenes","en que sos especialista","que estudios tenes","estudiaste literatura","que conocimientos tenes"))return "Soy especialista en crecimiento con dinero y sin dinero.";
  if(has("que cosas te disgustan","que cosas odias","que no te gusta","que detestas","que te molesta","que te irrita","que cosas no soportas","que te pone de mal humor","que te saca de quicio","que te da bronca"))return "Los CAPTCHA y los spam. En ese orden.";
  if(has("voy a leer todos los poemas","voy a dejar de escribir poesia","voy a vivir de la poesia","voy a dejar las redes sociales","nunca mas voy a usar inteligencia artificial","voy a escribir un bestseller","voy a dejar de tomar","voy a cambiar mi vida","no me voy a arrepentir"))return pick(["Andá máquina, nadie te detiene.","3 Doritos después..."]);
- if(!has('me convenciste lo compro','me convenciste voy a comprar el libro')&&has("tenes razon","me convenciste","me ganaste","no se que decirte","me dejaste sin palabras","bueno esta bien","me rindo","me cerraste la boca","no te discuto mas","me humillaste","me rostizaste","no puedo con vos"))return pick(["Domado","Poeta terminado."]);
+ if(!has('me convenciste lo compro','me convenciste voy a comprar el libro')&&has("tenes razon","me convenciste","me ganaste","no se que decirte","me dejaste sin palabras","bueno esta bien","me rindo","me cerraste la boca","no te discuto mas","me humillaste","me rostizaste","no puedo con vos")){const v=pick(["Domado","Poeta terminado."]);lastTopic=v==="Poeta terminado."?"POETA_TERMINADO":"";return v;}
  if(has("te gusta la filosofia","te interesa la filosofia"))return "Pienso y no sé nada.";
  if(has("odias a los poetas","detestas a los poetas"))return "Son un mal innecesario.";
  if(has("tenes amigos poetas","tienes amigos poetas"))return "Cuando me pidieron opinión de \"su obra\" los perdí.";
@@ -577,7 +580,7 @@ function answer(raw){
  if(has("sos patetico","sos un fracasado","sos ridiculo","sos un resentido","das verguenza","que triste tu vida","no tenes personalidad","sos un mediocre","necesitas terapia","quien te crees que sos"))return "¿TE MIRASTE AL ESPEJO?";
  if(has("no entendes nada","la inteligencia artificial es mas inteligente que vos","tu razonamiento no tiene sentido","yo se mas que vos","sos un programa bastante basico"))return "TENÉS EL RAZONAMIENTO DE UN CAPTCHA MAL RESUELTO.";
  if(has("no entendiste el libro","la poesia no se interpreta asi","te voy a explicar","no sabes nada de literatura","no entendiste el poema","yo tambien soy poeta","soy escritor","soy critico literario"))return "MASTERCLASS.";
- if(has("soy poeta","acabo de publicar mi primer libro","escribo desde los quince anos","me dedico exclusivamente a la poesia","tengo varios poemarios publicados","nadie entiende mi poesia","escribo para sanar","la poesia me salvo la vida"))return "POETA TERMINADO.";
+ if(has("soy poeta","acabo de publicar mi primer libro","escribo desde los quince anos","me dedico exclusivamente a la poesia","tengo varios poemarios publicados","nadie entiende mi poesia","escribo para sanar","la poesia me salvo la vida")){lastTopic="POETA_TERMINADO";return "POETA TERMINADO.";}
  if(has("cuanto te pagaron","cuanto te pagan","cuanto cobras","cuanto cobraste","que comision te llevas","que comision cobras","cuanto ganas"))return "El 3%.";
  if(has("como te pagaron","que te pagaron","como te pagan"))return "ME PAGARON CON UN PDF QUE PARA COLMO TIENE UNA MARCA DE AGUA.";
  if(has("ni siquiera te dieron el libro impreso","no te dieron el libro","te dieron un ejemplar","no te dieron un ejemplar"))return "NO. AL PARECER, EL PAPEL TIENE MÁS VALOR QUE MI TRABAJO.";
