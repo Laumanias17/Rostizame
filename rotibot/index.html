@@ -269,6 +269,9 @@ function answer(raw){
  // V73 — reconocimiento de poetas
  if(has('como sabes que soy poeta','como supiste que soy poeta','como te diste cuenta de que soy poeta','como te diste cuenta que soy poeta','por que pensas que soy poeta','por que crees que soy poeta','como sabes que escribo poesia')){lastTopic='';return 'Por la necesidad de saber qué opino de vos.';}
 
+ // V75 — lectores antes que poetas
+ if(has('me gusta leer','me encanta leer','no escribo poesia solo leo','no escribo poesia solamente leo','no escribo solo leo','solo leo','solamente leo','soy lector','soy lectora')){lastTopic='';return 'Excelente. La poesía necesita más torneros y menos clavos.';}
+
  // V74 — negación de ser poeta
  if(has('y si te digo que no soy poeta','si te digo que no soy poeta','no soy poeta','yo no soy poeta','no escribo poesia','no soy escritor','no soy escritora')){lastTopic='';return '¿Y viniste a la presentación de un libro en vez de ir a la Noche de las Heladerías?';}
 
