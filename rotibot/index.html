@@ -233,6 +233,9 @@ function answer(raw){
  // V61 — orden de lectura y juego
  if(has('primero leo y despues juego','primero juego y despues leo','que hago primero leo o juego','que hago primero juego o leo','leo primero o juego','juego primero o leo','tengo que leer antes de jugar','hay que leer antes de jugar','puedo jugar antes de leer','debo leer primero','tengo que leer primero')){lastTopic='';return 'No necesariamente. El orden de los factores no altera mi 3%.';}
 
+ // V62 — actividad actual
+ if(has('y ahora que haces','ahora que haces','que haces ahora','que estas haciendo ahora','que estas haciendo','en que andas','que haces en este momento')){lastTopic='';return 'Espero que alguien me escanee. Es la versión digital de mendigar afecto.';}
+
  // V45 — acompañamiento
  if(has('acompaname','me acompanarias','me acompanias','me acompanás','queres acompanarme','podes acompanarme','veni conmigo','ven conmigo','me haces compania','haceme compania')){lastTopic='';return 'Hasta donde llegue el wifi. No confundas conectividad con afecto.';}
 
