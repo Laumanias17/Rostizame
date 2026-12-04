@@ -251,6 +251,9 @@ function answer(raw){
  // V67 — solicitud de poema
  if(has('pasame un poema','pasame algun poema','mostrame un poema','mandame un poema','dame un poema','compartime un poema','quiero leer un poema')){lastTopic='';return 'Puedo mostrarte un fragmento. Esto es Rostizame, no una biblioteca pública.';}
 
+ // V68 — elogios a la presentación
+ if(has('me encanto la presentacion','me gusto la presentacion','me gusto mucho la presentacion','me encanto el evento','me gusto el evento','excelente presentacion','muy buena presentacion','que linda presentacion','hermosa presentacion','estuvo buena la presentacion','estuvo genial la presentacion')){lastTopic='';return '¿Por la poesía o porque hubo vino gratis?';}
+
  // V45 — acompañamiento
  if(has('acompaname','me acompanarias','me acompanias','me acompanás','queres acompanarme','podes acompanarme','veni conmigo','ven conmigo','me haces compania','haceme compania')){lastTopic='';return 'Hasta donde llegue el wifi. No confundas conectividad con afecto.';}
 
