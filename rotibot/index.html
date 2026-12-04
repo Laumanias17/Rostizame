@@ -230,6 +230,9 @@ function answer(raw){
  // V60 — juego favorito
  if(has('cual es el mejor juego','que juego es el mejor','cual es tu juego favorito','que juego te gusta mas','que juego te gusta','que juego me recomendas','cual es tu juego preferido','cual de los juegos te gusta mas','cual es el juego que mas te gusta')){lastTopic='';return pick(['A mí me gusta el de la tortuga. Soy fan de todo lo que escape.','El de la censura. Es el único en el que desaparece la poesía.']);}
 
+ // V61 — orden de lectura y juego
+ if(has('primero leo y despues juego','primero juego y despues leo','que hago primero leo o juego','que hago primero juego o leo','leo primero o juego','juego primero o leo','tengo que leer antes de jugar','hay que leer antes de jugar','puedo jugar antes de leer','debo leer primero','tengo que leer primero')){lastTopic='';return 'No necesariamente. El orden de los factores no altera mi 3%.';}
+
  // V45 — acompañamiento
  if(has('acompaname','me acompanarias','me acompanias','me acompanás','queres acompanarme','podes acompanarme','veni conmigo','ven conmigo','me haces compania','haceme compania')){lastTopic='';return 'Hasta donde llegue el wifi. No confundas conectividad con afecto.';}
 
