@@ -239,6 +239,9 @@ function answer(raw){
  // V63 — repregunta sobre afecto
  if(has('y eso esta mal','eso esta mal','esta mal','te parece mal','y que tiene de malo','que tiene de malo')){lastTopic='';return 'No. Los humanos hacen lo mismo, pero le llaman redes sociales.';}
 
+ // V64 — buen punto
+ if(has('buen punto','muy buen punto','es un buen punto','tenes un buen punto','que buen punto')){lastTopic='';return 'Estoy lleno de buenos puntos. Soy un código.';}
+
  // V45 — acompañamiento
  if(has('acompaname','me acompanarias','me acompanias','me acompanás','queres acompanarme','podes acompanarme','veni conmigo','ven conmigo','me haces compania','haceme compania')){lastTopic='';return 'Hasta donde llegue el wifi. No confundas conectividad con afecto.';}
 
