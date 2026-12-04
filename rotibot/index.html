@@ -215,6 +215,9 @@ function answer(raw){
  // V54 — problemas del libro
  if(has('que problema','que problemas','cual es el problema','cuales son los problemas','que problemas encontraste','que problema encontraste','que problemas tiene el libro','a que problema te referis')){lastTopic='';return 'Si enumero los problemas, te quedás sin vino.';}
 
+ // V56 — decisión de compra
+ if(!has('no lo compro','no compro','no me lo compro','no voy a comprar','no voy a comprarlo','no quiero comprarlo','no quiero comprar el libro')&&( /^(?:(?:bueno|dale|si|entonces|listo|ok|perfecto) )*(?:lo compro|me lo compro|voy a comprarlo|voy a comprar el libro|compro el libro|compro rostizame|me llevo el libro|me lo llevo|quiero comprarlo|quiero comprar el libro)$/.test(t))){lastTopic='';return 'Excelente. Mi 3% agradece tu falta de criterio.';}
+
  // V45 — acompañamiento
  if(has('acompaname','me acompanarias','me acompanias','me acompanás','queres acompanarme','podes acompanarme','veni conmigo','ven conmigo','me haces compania','haceme compania')){lastTopic='';return 'Hasta donde llegue el wifi. No confundas conectividad con afecto.';}
 
