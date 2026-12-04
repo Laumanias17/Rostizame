@@ -207,6 +207,11 @@ function answer(raw){
  // V53 — ego literario
  if(has('ego literario','ego de los poetas','ego de los escritores','ego de los autores','ego de un poeta','ego de un escritor')){lastTopic='';return 'Es directamente proporcional a la cantidad de ejemplares que el autor tiene sin vender.';}
 
+ // V55 — memoria compartida del botón y del chat
+ if(has('rostizar libro','rostizar el libro','rostiza el libro','rostizame el libro','rostiza rostizame','rostizar rostizame')){lastTopic='ROSTIZAR_LIBRO';lastAnswer=pick(roasts);return lastAnswer;}
+ if(lastTopic==='ROSTIZAR_LIBRO'&&/^(?:(?:y|pero) )?(?:por que|porque|por que decis eso|que tiene de malo|a que te referis|como asi|cuales|cual|que problema|que problemas|cual es el problema|cuales son los problemas|que problemas encontraste)$/.test(t)){lastTopic='ROSTIZAR_LIBRO';return 'Si enumero los problemas, te quedás sin vino.';}
+ if(lastTopic==='ROSTIZAR_LIBRO'&&/^(?:y )?(?:otro|otra|otro problema|otra critica|segui|continua|que mas|algo mas)$/.test(t)){const options=roasts.filter(x=>x!==lastAnswer);lastAnswer=pick(options);return lastAnswer;}
+
  // V54 — problemas del libro
  if(has('que problema','que problemas','cual es el problema','cuales son los problemas','que problemas encontraste','que problema encontraste','que problemas tiene el libro','a que problema te referis')){lastTopic='';return 'Si enumero los problemas, te quedás sin vino.';}
 
@@ -841,6 +846,6 @@ function answer(raw){
  return pick(fallback);
 }
 function send(){let v=Q.value.trim();if(!v)return;add(v,'user');Q.value='';setTimeout(()=>add(answer(v)),260)}
-S.onclick=send;Q.addEventListener('keydown',e=>{if(e.key==='Enter')send()});R.onclick=()=>{add('ROSTIZAR LIBRO','user');setTimeout(()=>add('ESCANEANDO ROSTIZAME...','sys'),150);setTimeout(()=>add(roasts[Math.floor(Math.random()*roasts.length)]),850)};
+S.onclick=send;Q.addEventListener('keydown',e=>{if(e.key==='Enter')send()});R.onclick=()=>{add('ROSTIZAR LIBRO','user');const roast=answer('ROSTIZAR LIBRO');setTimeout(()=>add('ESCANEANDO ROSTIZAME...','sys'),150);setTimeout(()=>add(roast),850)};
 add('CARGANDO ROSTIZAME...','sys');setTimeout(()=>add('LIBRO DETECTADO. 13 PROBLEMAS ENCONTRADOS.','sys'),450);setTimeout(()=>add('NO ESTOY ACÁ PARA AYUDAR. ESCRIBÍ ALGO.'),900);
 </script></body></html>
