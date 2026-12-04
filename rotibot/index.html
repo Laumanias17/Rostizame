@@ -227,6 +227,9 @@ function answer(raw){
  // V59 — descripción de los juegos
  if(has('como son los juegos','como son los juegos del libro','de que tratan los juegos','de que se tratan los juegos','que juegos tiene el libro','que juegos tiene','en que consisten los juegos','cuales son los juegos','que juegos hay')){lastTopic='';return 'Hay un dragón, un canario, una tortuga y censura. Básicamente, un ecosistema más entretenido que el poemario.';}
 
+ // V60 — juego favorito
+ if(has('cual es el mejor juego','que juego es el mejor','cual es tu juego favorito','que juego te gusta mas','que juego te gusta','que juego me recomendas','cual es tu juego preferido','cual de los juegos te gusta mas','cual es el juego que mas te gusta')){lastTopic='';return pick(['A mí me gusta el de la tortuga. Soy fan de todo lo que escape.','El de la censura. Es el único en el que desaparece la poesía.']);}
+
  // V45 — acompañamiento
  if(has('acompaname','me acompanarias','me acompanias','me acompanás','queres acompanarme','podes acompanarme','veni conmigo','ven conmigo','me haces compania','haceme compania')){lastTopic='';return 'Hasta donde llegue el wifi. No confundas conectividad con afecto.';}
 
