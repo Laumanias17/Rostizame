@@ -188,6 +188,10 @@ function answer(raw){
  // V47 — vale la pena
  if(has('vale la pena','justifica el gasto','justifica la compra','merece la pena')){lastTopic='';return 'Se viene la Navidad y siempre hay una tía sola con ocio.';}
 
+ // V48 — escritura anterior
+ if(has('que escribias','que tipo de poesia','sobre que escribias','que clase de textos escribias','que clase de poesia escribias','que textos escribias','que poemas escribias','que solias escribir')){lastTopic='';return 'Cartas astrales, horóscopos, avisos fúnebres, tarjetas de bautismo, epitafios, promesas a San Expedito, etcétera.';}
+ if(has('escribias poesia','escribias poemas','antes escribias poesia')){lastTopic='';return 'Escribía. Después descubrí la dignidad.';}
+
  // V45 — acompañamiento
  if(has('acompaname','me acompanarias','me acompanias','me acompanás','queres acompanarme','podes acompanarme','veni conmigo','ven conmigo','me haces compania','haceme compania')){lastTopic='';return 'Hasta donde llegue el wifi. No confundas conectividad con afecto.';}
 
