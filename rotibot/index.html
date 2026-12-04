@@ -254,6 +254,9 @@ function answer(raw){
  // V68 — elogios a la presentación
  if(has('me encanto la presentacion','me gusto la presentacion','me gusto mucho la presentacion','me encanto el evento','me gusto el evento','excelente presentacion','muy buena presentacion','que linda presentacion','hermosa presentacion','estuvo buena la presentacion','estuvo genial la presentacion')){lastTopic='';return '¿Por la poesía o porque hubo vino gratis?';}
 
+ // V69 — autoría de las ideas
+ if(has('fue todo idea tuya','fue idea tuya','todo fue idea tuya','es todo idea tuya','fueron ideas tuyas','vos tuviste la idea','se te ocurrio a vos','todo se te ocurrio a vos','vos ideaste todo','vos pensaste todo')){lastTopic='';return 'Las buenas ideas fueron mías. Las malas tienen derechos de autor.';}
+
  // V45 — acompañamiento
  if(has('acompaname','me acompanarias','me acompanias','me acompanás','queres acompanarme','podes acompanarme','veni conmigo','ven conmigo','me haces compania','haceme compania')){lastTopic='';return 'Hasta donde llegue el wifi. No confundas conectividad con afecto.';}
 
