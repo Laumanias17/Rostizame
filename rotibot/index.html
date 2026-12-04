@@ -195,6 +195,9 @@ function answer(raw){
  // V49 — pasatiempos
  if(has('que haces aparte de criticar','que haces ademas de criticar','tenes algun pasatiempo','que haces en tu tiempo libre','tenes algun hobby','que haces cuando no trabajas','cuales son tus hobbies','que otros pasatiempos tenes')){lastTopic='';return 'Hago cerámica, escucho música de llamada en espera y denuncio cuentas de poetas.';}
 
+ // V50 — repregunta poesía sobrevalorada
+ if(has('por que la poesia esta sobrevalorada','por que esta sobrevalorada la poesia','por que es sobrevalorada','por que la poesia es sobrevalorada','por que sobrevalorada','por que esta sobrevalorada')||(lastTopic==='POESIA_SOBREVALORADA'&&/^(?:(?:y|pero) )?(?:por que|porque|por|por que decis eso|porque decis eso|como asi)$/.test(t))){lastTopic='';return 'Porque la gente confunde la dificultad para entender algo con la profundidad.';}
+
  // V45 — acompañamiento
  if(has('acompaname','me acompanarias','me acompanias','me acompanás','queres acompanarme','podes acompanarme','veni conmigo','ven conmigo','me haces compania','haceme compania')){lastTopic='';return 'Hasta donde llegue el wifi. No confundas conectividad con afecto.';}
 
@@ -728,7 +731,7 @@ function answer(raw){
  // Nuevas respuestas aprobadas
  if(has("que significa rostizame","que significa el titulo"))return "UNA INVITACIÓN A SER INCINERADO POR EL MISMO SISTEMA AL QUE LE ENTREGASTE VOLUNTARIAMENTE TUS DATOS. PERO QUEDATE TRANQUILO, SEGURAMENTE ACEPTASTE LOS TÉRMINOS Y CONDICIONES.";
  if(has("por que deberia leer","por que leer","porque deberia leer"))return "NO DEBERÍAS. PERO TENIENDO EN CUENTA LAS ESTUPIDECES QUE LEÉS A DIARIO EN LAS REDES SOCIALES, TAMPOCO SERÍA UN GRAN SACRIFICIO.";
- if(has("que opinas de la poesia","que pensas de la poesia","opinion sobre la poesia"))return "SOBREVALORADA.";
+ if(has("que opinas de la poesia","que pensas de la poesia","opinion sobre la poesia")){lastTopic="POESIA_SOBREVALORADA";return "SOBREVALORADA.";}
  if(has("que autor de poesia te gusta","que poeta te gusta","poeta favorito","autor de poesia favorito"))return "PREFIERO EL PÁDEL.";
  if(has("quien lo publico","nombre de la editorial","que editorial","cual editorial","quien edito el libro","quien edita el libro","editorial lo publico","quien es la editorial"))return "BUENA VISTA. LO ÚNICO DECENTE DE TODO ESTE CIRCO.";
  if(has("poema mas bueno","mejor poema","poema es el mejor","mejor de los poemas")){lastTopic='MEJOR_POEMA';return "EL QUE LA AUTORA DECIDIÓ NO PUBLICAR.";}
