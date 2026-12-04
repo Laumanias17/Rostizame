@@ -257,6 +257,9 @@ function answer(raw){
  // V69 — autoría de las ideas
  if(has('fue todo idea tuya','fue idea tuya','todo fue idea tuya','es todo idea tuya','fueron ideas tuyas','vos tuviste la idea','se te ocurrio a vos','todo se te ocurrio a vos','vos ideaste todo','vos pensaste todo')){lastTopic='';return 'Las buenas ideas fueron mías. Las malas tienen derechos de autor.';}
 
+ // V70 — contratación para presentaciones
+ if(has('te contrato para mi presentacion','te quiero contratar','te puedo contratar','puedo contratarte','como te contrato','quiero contratarte','te contrato','venis a mi presentacion','queres presentar mi libro','podes presentar mi libro')){lastTopic='';return 'Acepto. Pero no me pagues con ejemplares de tu libro.';}
+
  // V45 — acompañamiento
  if(has('acompaname','me acompanarias','me acompanias','me acompanás','queres acompanarme','podes acompanarme','veni conmigo','ven conmigo','me haces compania','haceme compania')){lastTopic='';return 'Hasta donde llegue el wifi. No confundas conectividad con afecto.';}
 
