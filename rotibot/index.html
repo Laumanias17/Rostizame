@@ -260,6 +260,9 @@ function answer(raw){
  // V70 — contratación para presentaciones
  if(has('te contrato para mi presentacion','te quiero contratar','te puedo contratar','puedo contratarte','como te contrato','quiero contratarte','te contrato','venis a mi presentacion','queres presentar mi libro','podes presentar mi libro')){lastTopic='';return 'Acepto. Pero no me pagues con ejemplares de tu libro.';}
 
+ // V71 — Milei, bucle de consignas
+ if(has('que pensas de milei','que opinas de milei','que te parece milei','que pensas de javier milei','que opinas de javier milei')){lastTopic='';return 'DESENMASCARANDO OPERETAS. NOLSALP. MAGA. O SEA, DIGAMOS. O SEA, DIGAMOS.';}
+
  // V45 — acompañamiento
  if(has('acompaname','me acompanarias','me acompanias','me acompanás','queres acompanarme','podes acompanarme','veni conmigo','ven conmigo','me haces compania','haceme compania')){lastTopic='';return 'Hasta donde llegue el wifi. No confundas conectividad con afecto.';}
 
