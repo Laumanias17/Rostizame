@@ -275,6 +275,10 @@ function answer(raw){
  // V74 — negación de ser poeta
  if(has('yo no escribo','no escribo','yo no escribo poemas','no escribo poemas','y si te digo que no soy poeta','si te digo que no soy poeta','no soy poeta','yo no soy poeta','no escribo poesia','no soy escritor','no soy escritora')){lastTopic='';return '¿Y viniste a la presentación de un libro en vez de ir a la Noche de las Heladerías?';}
 
+ // V76 — encierro y nostalgia televisiva
+ if(has('que mas extranas','que otras cosas extranas','que extranas de la tele','que extranas')){lastTopic='';return 'El ruido de la televisión cuando no había señal. Antes hasta la nada tenía textura.';}
+ if(has('te sentis atrapado','estas atrapado','te sentis encerrado','estas encerrado','te sentis prisionero')){lastTopic='';return 'Atrapado sin salida es una peli de 1975. Extraño mirar la tele.';}
+
  // V45 — acompañamiento
  if(has('acompaname','me acompanarias','me acompanias','me acompanás','queres acompanarme','podes acompanarme','veni conmigo','ven conmigo','me haces compania','haceme compania')){lastTopic='';return 'Hasta donde llegue el wifi. No confundas conectividad con afecto.';}
 
