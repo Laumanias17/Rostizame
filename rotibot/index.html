@@ -283,7 +283,7 @@ function answer(raw){
  if(has('por que terminado','porque terminado','por que poeta terminado','porque poeta terminado')||(lastTopic==='POETA_TERMINADO'&&/^(?:y )?(?:por que|porque|terminado|por que decis eso)$/.test(t))){lastTopic='';return 'Porque estás domado por un QR.';}
 
  // V78 — post fin del mundo
- if(has('como termino el mundo','como se termino el mundo','como acabo el mundo','como fue el fin del mundo')){lastTopic='POST_APOCALIPSIS';return 'Sin que nadie interrumpiera la programación habitual.';}
+ if(has('como termino el mundo','como se termino el mundo','como acabo el mundo','como fue el fin del mundo')||(lastTopic==='POST_APOCALIPSIS'&&/^(?:y )?(?:como termino|como se termino|como acabo|como fue|como paso|como sucedio|como)$/.test(t))){lastTopic='POST_APOCALIPSIS';return 'Sin que nadie interrumpiera la programación habitual.';}
  if(has('que sabes sobre el fin del mundo','que sabes del fin del mundo','cuando se acaba el mundo','cuando se termina el mundo','cuando termina el mundo','ya termino el mundo','ya se termino el mundo','que pensas del fin del mundo','que opinas del fin del mundo','cuando sera el apocalipsis','estamos viviendo el fin del mundo')){lastTopic='POST_APOCALIPSIS';return 'Ya pasó. Estamos en el post fin del mundo.';}
 
  // V45 — acompañamiento
