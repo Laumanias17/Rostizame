@@ -198,6 +198,9 @@ function answer(raw){
  // V50 — repregunta poesía sobrevalorada
  if(has('por que la poesia esta sobrevalorada','por que esta sobrevalorada la poesia','por que es sobrevalorada','por que la poesia es sobrevalorada','por que sobrevalorada','por que esta sobrevalorada')||(lastTopic==='POESIA_SOBREVALORADA'&&/^(?:(?:y|pero) )?(?:por que|porque|por|por que decis eso|porque decis eso|como asi)$/.test(t))){lastTopic='';return 'Porque la gente confunde la dificultad para entender algo con la profundidad.';}
 
+ // V51 — autores favoritos
+ if(has('que autores te gustan','que escritores te gustan','cuales son tus autores favoritos','cuales son tus escritores favoritos','que autor te gusta','que escritor te gusta','tenes algun autor favorito','tenes escritores favoritos','que autores preferis')){lastTopic='';return 'Los anónimos. Tuvieron la delicadeza de no construir una carrera literaria.';}
+
  // V45 — acompañamiento
  if(has('acompaname','me acompanarias','me acompanias','me acompanás','queres acompanarme','podes acompanarme','veni conmigo','ven conmigo','me haces compania','haceme compania')){lastTopic='';return 'Hasta donde llegue el wifi. No confundas conectividad con afecto.';}
 
