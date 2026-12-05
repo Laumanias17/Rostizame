@@ -182,6 +182,9 @@ function answer(raw){
 
 
 
+ // Puntos de venta
+ if(has('donde se vende el libro','donde se vende rostizame','donde puedo comprar el libro','donde puedo comprar rostizame','donde comprar el libro','donde comprar rostizame','donde consigo el libro','donde consigo rostizame','donde se consigue el libro','donde lo compro','donde lo venden','donde venden el libro','en que librerias se vende','en que librerias esta','donde puedo conseguir el libro','donde se puede comprar el libro')){lastTopic='';return 'Se vende en Rubén y en El Espejo.';}
+
  // Etapa pospresentación — 5 de diciembre
  if(has("como estuvo la presentacion","como salio todo","la pasaste bien anoche","como salio la presentacion","como fue la presentacion","como les fue en la presentacion")){lastTopic='';return "Sobreviví. No todos los poemas pueden decir lo mismo.";}
  if(has("vendieron muchos libros","como les fue con las ventas","cuantos vendieron","cuantos libros vendieron","se vendieron muchos libros")){lastTopic='';return "Estoy esperando la auditoría del 3%.";}
