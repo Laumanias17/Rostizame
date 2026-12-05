@@ -187,7 +187,7 @@ function answer(raw){
  // Presentaciones personales y memoria de sesión
  if(/^(?:(?:che|y|vos) )*(?:como te llamas|cual es tu nombre|quien sos|quien sos vos|tu nombre|como es tu nombre)(?: vos)?$/.test(t)){lastTopic='ESPERA_NOMBRE';return 'Me llamo Mario Callosa. ¿Y vos?';}
  if(/^(?:perdon|perdona|perdoname|disculpa|disculpame|lo siento)$/.test(t)){lastTopic='';return (visitorName?visitorName+', no':'No')+' soy sacerdote. Pero acepto ofrendas.';}
- if(/^(?:yo )?soy (?:una )?persona$/.test(t)){lastTopic='';return 'Nadie es perfecto'+(visitorName?', '+visitorName:'')+'.';}
+ if(/^(?:(?:yo )?soy (?:una )?)?persona(?: economicamente activa)?$/.test(t)){lastTopic='';return 'Nadie es perfecto'+(visitorName?', '+visitorName:'')+'.';}
  const intro=original.match(/^(?:(?:yo\s+)?me llamo|mi nombre es|decime|llamame|(?:yo\s+)?soy)\s+([\p{L}][\p{L}'’-]*(?:\s+[\p{L}][\p{L}'’-]*){0,3})[.!]?\s*$/iu);
  const bare=lastTopic==='ESPERA_NOMBRE'&&original.match(/^([\p{L}][\p{L}'’-]*(?:\s+[\p{L}][\p{L}'’-]*){0,2})[.!]?\s*$/u);
  const candidate=(intro||bare)?.[1];
