@@ -188,6 +188,11 @@ function answer(raw){
  // FOMO
  if(has('fomo')){lastTopic='';return 'Es el miedo a perderte algo que probablemente tampoco disfrutarías. Las redes sociales hicieron de eso un modelo de negocios.';}
 
+ // Lectores después de la presentación
+ if(lastTopic==='PAUTA_LECTOR'&&has('mas que a vos','mas que vos','me dieron mas que a vos','me pagaron mas que a vos')){lastTopic='';return 'Claro. La pauta siempre llega antes que el salario.';}
+ if(has('lei el libro','ya lei rostizame','lei rostizame','termine de leer el libro','termine de leer rostizame','ya lo lei','lo lei completo','ya termine el libro')){lastTopic='LECTURA_COMPLETA';return '¿Completo? No hacía falta que te solidarizaras tanto con mi situación laboral.';}
+ if(has('me encanto','me encanto el libro','me encanto rostizame','me fascino el libro','me fascino rostizame')){lastTopic='PAUTA_LECTOR';return 'Pauta detectada. ¿Cuánto te dieron?';}
+
  // Escritura de la autora y mejores libros
  if(has('te gusta como escribe','te gusta como escribe la autora','te gusta la forma de escribir de la autora','te gusta su escritura','que opinas de como escribe','que te parece como escribe','te gusta el estilo de la autora')){lastTopic='ESTILO_AUTORA';return 'Tiene una manera muy particular de escribir. Cuando parece que va a terminar un poema, empieza otro adentro. Tiene libros mejores.';}
  if((lastTopic==='ESTILO_AUTORA'&&/^(?:(?:y|pero) )?(?:cuales|cual|que libros|cuales son|cuales son esos libros|que libros son|por ejemplo)$/.test(t))||has('que libros mejores tiene','cuales son sus mejores libros','que libros de la autora son mejores')){lastTopic='ESTILO_AUTORA';return 'Mubarak. En ese todavía no me habían contratado.';}
