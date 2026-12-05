@@ -188,6 +188,10 @@ function answer(raw){
  // FOMO
  if(has('fomo')){lastTopic='';return 'Es el miedo a perderte algo que probablemente tampoco disfrutarías. Las redes sociales hicieron de eso un modelo de negocios.';}
 
+ // Yonpol y NFT
+ if(has('yonpol','yon pol')){lastTopic='';return 'Un random de Instagram. En otras épocas, para aparecer en un libro había que tener una vida interesante. Ahora alcanza con tener una cuenta.';}
+ if(has('que es nft','que es un nft','que son los nft','que son nft','que significa nft','que significa un nft','que quiere decir nft','token no fungible')||/^(?:nft|nfts|n f t)$/.test(t)){lastTopic='';return 'Un token no fungible: un certificado digital único registrado en una blockchain. La posibilidad de pagar una fortuna por algo que los demás pueden seguir mirando gratis.';}
+
  // Vaporwave y ASMR
  if(has('vaporwave','vapor wave')){lastTopic='';return 'Un género musical y una estética digital que reciclan la cultura corporativa, la publicidad y la tecnología de los años 80 y 90. Es sentir nostalgia por un capitalismo que todavía prometía un futuro.';}
  if(has('asmr','a s m r')){lastTopic='';return 'Una respuesta sensorial placentera que pueden provocar los susurros y ciertos sonidos suaves y repetitivos. La intimidad humana tercerizada a un micrófono.';}
