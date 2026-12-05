@@ -185,6 +185,12 @@ function answer(raw){
  // Puntos de venta
  if(has('donde se vende el libro','donde se vende rostizame','donde puedo comprar el libro','donde puedo comprar rostizame','donde comprar el libro','donde comprar rostizame','donde consigo el libro','donde consigo rostizame','donde se consigue el libro','donde lo compro','donde lo venden','donde venden el libro','en que librerias se vende','en que librerias esta','donde puedo conseguir el libro','donde se puede comprar el libro')){lastTopic='';return 'Se vende en Rubén y en El Espejo.';}
 
+ // Recuerdos de la presentación
+ if(has('que es lo que mas te gusto de la presentacion','que fue lo que mas te gusto de la presentacion','que mas te gusto de la presentacion','que te gusto mas de la presentacion','cual fue la mejor parte de la presentacion','que fue lo mejor de la presentacion','que es lo mejor de la presentacion')){lastTopic='ANTENA_PRESENTACION';return 'Me gustó el pibe que tenía una antena en la cabeza. La mejor parte fue cuando encendió la radio.';}
+ if(lastTopic==='ANTENA_PRESENTACION'&&has('por que te gusto tanto','por que te gusto','por que','porque','por que decis eso'))return 'Sentí que había otro dispositivo en la sala.';
+ if(lastTopic==='ANTENA_PRESENTACION'&&has('lo conocias','ya lo conocias','conocias al pibe','lo conoces','conocias al chico'))return 'Estábamos en la misma frecuencia.';
+ if(has('te gusto la presentacion','que opinas de la presentacion','que te parecio la presentacion','disfrutaste la presentacion','te gusto la presentacion de rostizame')){lastTopic='';return 'Los chicos salvaron todo. El vino estaba tibio.';}
+
  // Etapa pospresentación — 5 de diciembre
  if(has("como estuvo la presentacion","como salio todo","la pasaste bien anoche","como salio la presentacion","como fue la presentacion","como les fue en la presentacion")){lastTopic='';return "Sobreviví. No todos los poemas pueden decir lo mismo.";}
  if(has("vendieron muchos libros","como les fue con las ventas","cuantos vendieron","cuantos libros vendieron","se vendieron muchos libros")){lastTopic='';return "Estoy esperando la auditoría del 3%.";}
