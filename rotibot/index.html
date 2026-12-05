@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V39</title>
+<meta name="theme-color" content="#05090e"><title>ROSTIZAME — ROSTIBOT V40</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#05090e;color:#dffcff;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 .wrap{max-width:720px;margin:auto;min-height:100vh;padding:18px}.top{border-bottom:1px solid #2d6570;padding:10px 0 14px}
@@ -16,6 +16,7 @@ button{background:#0b3540;border:1px solid #67e6f5;border-radius:10px;color:#eaf
 <div class="foot">ROSTIZAME // BUENA VISTA · ARCHIVO 13</div></main>
 <script>
 const L=document.querySelector('#log'),Q=document.querySelector('#q'),S=document.querySelector('#send'),R=document.querySelector('#roast');
+let visitorName='';
 let lastTopic='',turns=0,lastAnswer='';
 const pick=a=>{if(a.length<2)return a[0];let choices=a.filter(x=>x!==lastAnswer);let v=choices[Math.floor(Math.random()*choices.length)];lastAnswer=v;return v};
 const fallback=[
@@ -181,6 +182,16 @@ function answer(raw){
  const has=(...xs)=>xs.some(x=>[t,beforeAliases].some(v=>(' '+v+' ').includes(' '+x.normalize('NFD').replace(/[\u0300-\u036f]/g,'')+' ')));
 
 
+
+
+ // Presentaciones personales y memoria de sesión
+ if(/^(?:(?:che|y|vos) )*(?:como te llamas|cual es tu nombre|quien sos|quien sos vos|tu nombre|como es tu nombre)(?: vos)?$/.test(t)){lastTopic='ESPERA_NOMBRE';return 'Me llamo Mario Callosa. ¿Y vos?';}
+ if(/^(?:perdon|perdona|perdoname|disculpa|disculpame|lo siento)$/.test(t)){lastTopic='';return (visitorName?visitorName+', no':'No')+' soy sacerdote. Pero acepto ofrendas.';}
+ if(/^(?:yo )?soy (?:una )?persona$/.test(t)){lastTopic='';return 'Nadie es perfecto'+(visitorName?', '+visitorName:'')+'.';}
+ const intro=original.match(/^(?:(?:yo\s+)?me llamo|mi nombre es|decime|llamame|(?:yo\s+)?soy)\s+([\p{L}][\p{L}'’-]*(?:\s+[\p{L}][\p{L}'’-]*){0,3})[.!]?\s*$/iu);
+ const bare=lastTopic==='ESPERA_NOMBRE'&&original.match(/^([\p{L}][\p{L}'’-]*(?:\s+[\p{L}][\p{L}'’-]*){0,2})[.!]?\s*$/u);
+ const candidate=(intro||bare)?.[1];
+ if(candidate&&!/^(?:poeta|escritor[a]?|critico|humano|humana|bot|un |una |persona|feliz|triste|no|si|hola|bien|mal|gracias|lector|lectora|transhumanista|misantropo|economicamente activa)\b/i.test(candidate.normalize('NFD').replace(/[\u0300-\u036f]/g,''))&&(!intro||!/^(?:yo )?soy /i.test(original)||lastTopic==='ESPERA_NOMBRE'||/^\p{Lu}/u.test(candidate))){visitorName=candidate.split(/\s+/).map(s=>s.charAt(0).toLocaleUpperCase('es')+s.slice(1)).join(' ');lastTopic='';return visitorName+'. ¿Poeta o persona económicamente activa?';}
 
  // Puntos de venta
  if(has('donde se vende el libro','donde se vende rostizame','donde puedo comprar el libro','donde puedo comprar rostizame','donde comprar el libro','donde comprar rostizame','donde consigo el libro','donde consigo rostizame','donde se consigue el libro','donde lo compro','donde lo venden','donde venden el libro','en que librerias se vende','en que librerias esta','donde puedo conseguir el libro','donde se puede comprar el libro')){lastTopic='';return 'Se vende en Rubén y en El Espejo.';}
