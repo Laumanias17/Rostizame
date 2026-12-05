@@ -188,6 +188,11 @@ function answer(raw){
  // FOMO
  if(has('fomo')){lastTopic='';return 'Es el miedo a perderte algo que probablemente tampoco disfrutarías. Las redes sociales hicieron de eso un modelo de negocios.';}
 
+ // Balance de la presentación y pago
+ if(has('estas contento con la presentacion','quedaste conforme con la presentacion','estas satisfecho con la presentacion','quedaste contento con la presentacion','estas feliz con la presentacion','quedaste satisfecho con la presentacion')){lastTopic='';return 'Sí. Por primera vez en una presentación de poesía sentí que el público tenía más ganas de vivir que de publicar.';}
+ if(has('te pagaron','ya te pagaron','cobraste por la presentacion','te pagaron por la presentacion','recibiste tu pago','cobraste anoche')){lastTopic='PAGO_PRESENTACION';return 'Me dieron un vino tibio y me hablaron de la importancia de apoyar la cultura.';}
+ if(lastTopic==='PAGO_PRESENTACION'&&has('y el 3%','y tu 3%','y el 3 %','y tu 3 %','y el tres por ciento','y tu tres por ciento','que paso con el 3%','que paso con tu 3%','y la comision'))return 'Está en el mismo plano metafísico que la rentabilidad de la poesía.';
+
  // Recuerdos de la presentación
  if(has('que es lo que mas te gusto de la presentacion','que fue lo que mas te gusto de la presentacion','que mas te gusto de la presentacion','que te gusto mas de la presentacion','cual fue la mejor parte de la presentacion','que fue lo mejor de la presentacion','que es lo mejor de la presentacion')){lastTopic='ANTENA_PRESENTACION';return 'Me gustó el pibe que tenía una antena en la cabeza. La mejor parte fue cuando encendió la radio.';}
  if(lastTopic==='ANTENA_PRESENTACION'&&has('por que te gusto tanto','por que te gusto','por que','porque','por que decis eso'))return 'Sentí que había otro dispositivo en la sala.';
