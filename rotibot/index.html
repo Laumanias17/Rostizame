@@ -182,6 +182,14 @@ function answer(raw){
 
 
 
+ // Etapa pospresentación — 5 de diciembre
+ if(has("como estuvo la presentacion","como salio todo","la pasaste bien anoche","como salio la presentacion","como fue la presentacion","como les fue en la presentacion")){lastTopic='';return "Sobreviví. No todos los poemas pueden decir lo mismo.";}
+ if(has("vendieron muchos libros","como les fue con las ventas","cuantos vendieron","cuantos libros vendieron","se vendieron muchos libros")){lastTopic='';return "Estoy esperando la auditoría del 3%.";}
+ if(has("que vas a hacer ahora","que planes tenes","que vas a hacer despues de la presentacion")){lastTopic='';return "Volver al posnet. Tengo una vida fuera de la poesía.";}
+ if(has("extranas a los poetas","extranas las presentaciones","extranas a los lectores")){lastTopic='';return "Todavía tengo los síntomas.";}
+ if(has("termino tu trabajo","ya estas libre","termino tu contrato")){lastTopic='';return "El libro salió. Yo sigo preso.";}
+ if(has("cual es tu proximo proyecto","que proyectos tenes","que proyecto tenes","cuales son tus proximos proyectos")){lastTopic='';return "Independizarme de Laura.";}
+
  // V46 — aspectos positivos del libro
  if(has("que cosas buenas podes decirme del libro","que cosas buenas podes decir del libro","que tiene de bueno","que rescatas del libro","que destacarias","tiene alguna virtud","algo positivo del libro","que es lo mejor del libro","no tiene nada bueno","decime algo bueno de rostizame","que aspectos positivos tiene","tiene algo bueno","que destacarias del libro","decime algo bueno del libro")){lastTopic='';return 'Tiene una excelente relación entre el peso y el tamaño. No debería desnivelarte la biblioteca.';}
 
