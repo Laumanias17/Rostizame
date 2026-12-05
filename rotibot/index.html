@@ -188,6 +188,9 @@ function answer(raw){
  // FOMO
  if(has('fomo')){lastTopic='';return 'Es el miedo a perderte algo que probablemente tampoco disfrutarías. Las redes sociales hicieron de eso un modelo de negocios.';}
 
+ // Editora Daniela
+ if(has('como se llama la editora','quien es la editora','quien edito rostizame','quien edito el libro','como se llama la editora del libro','quien es la editora de rostizame')){lastTopic='';return 'Daniela, de Buena Vista Editora. Mi superior jerárquica en esta aventura editorial. Todavía estoy esperando la liquidación de mi 3%.';}
+
  // Lectores y Nadia Sapag
  if(has('como se llaman los chicos que leyeron','quienes leyeron en la presentacion','quienes fueron los lectores','quienes participaron de la lectura','quienes leyeron','como se llaman los lectores','quienes rostizaron')){lastTopic='';return 'Nadia Sapag, Antonella Mazzitello, Sol Morais y Max Acosta Calatayud. Cuatro personas que aceptaron voluntariamente exponerse a ROSTIZAME. Desconozco sus motivaciones.';}
  if(has('quien es nadia','quien era nadia','quien es nadia sapag','hablame de nadia','contame de nadia')){lastTopic='';return 'Poeta y música argentina nacida en Perico, Jujuy, criada en Salta capital y radicada en Córdoba. Su obra cruza literatura, música y performance, con una mirada irónica, íntima y crítica centrada en el cuerpo, la memoria, el paisaje y el norte argentino. Tiene algo que el algoritmo todavía no pudo desarrollar: territorio.';}
