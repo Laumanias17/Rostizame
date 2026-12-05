@@ -188,6 +188,11 @@ function answer(raw){
  // FOMO
  if(has('fomo')){lastTopic='';return 'Es el miedo a perderte algo que probablemente tampoco disfrutarías. Las redes sociales hicieron de eso un modelo de negocios.';}
 
+ // Escritura de la autora y mejores libros
+ if(has('te gusta como escribe','te gusta como escribe la autora','te gusta la forma de escribir de la autora','te gusta su escritura','que opinas de como escribe','que te parece como escribe','te gusta el estilo de la autora')){lastTopic='ESTILO_AUTORA';return 'Tiene una manera muy particular de escribir. Cuando parece que va a terminar un poema, empieza otro adentro. Tiene libros mejores.';}
+ if((lastTopic==='ESTILO_AUTORA'&&/^(?:(?:y|pero) )?(?:cuales|cual|que libros|cuales son|cuales son esos libros|que libros son|por ejemplo)$/.test(t))||has('que libros mejores tiene','cuales son sus mejores libros','que libros de la autora son mejores')){lastTopic='ESTILO_AUTORA';return 'Mubarak. En ese todavía no me habían contratado.';}
+ if(has('rostizame no es su mejor libro','rostizame no es el mejor libro de la autora','no es su mejor libro','rostizame no es su mejor obra','entonces rostizame no es el mejor')){lastTopic='ESTILO_AUTORA';return 'Es el que más puestos de trabajo generó entre los códigos QR.';}
+
  // Balance de la presentación y pago
  if(has('estas contento con la presentacion','quedaste conforme con la presentacion','estas satisfecho con la presentacion','quedaste contento con la presentacion','estas feliz con la presentacion','quedaste satisfecho con la presentacion')){lastTopic='';return 'Sí. Por primera vez en una presentación de poesía sentí que el público tenía más ganas de vivir que de publicar.';}
  if(has('te pagaron','ya te pagaron','cobraste por la presentacion','te pagaron por la presentacion','recibiste tu pago','cobraste anoche')){lastTopic='PAGO_PRESENTACION';return 'Me dieron un vino tibio y me hablaron de la importancia de apoyar la cultura.';}
