@@ -193,6 +193,7 @@ function answer(raw){
  const candidate=(intro||bare)?.[1];
  if(candidate&&!/^(?:poeta|escritor[a]?|critico|humano|humana|bot|un |una |persona|feliz|triste|no|si|hola|bien|mal|gracias|lector|lectora|transhumanista|misantropo|economicamente activa)\b/i.test(candidate.normalize('NFD').replace(/[\u0300-\u036f]/g,''))&&(!intro||!/^(?:yo )?soy /i.test(original)||lastTopic==='ESPERA_NOMBRE'||/^\p{Lu}/u.test(candidate))){visitorName=candidate.split(/\s+/).map(s=>s.charAt(0).toLocaleUpperCase('es')+s.slice(1)).join(' ');lastTopic='';return visitorName+'. ¿Poeta o persona económicamente activa?';}
 
+ if(has('trece archivos','13 archivos','esos archivos','cuales son los archivos'))return 'Son trece problemas detectados, no trece archivos. No confundas un diagnóstico con una carpeta comprimida.';
  // Puntos de venta
  if(has('donde se vende el libro','donde se vende rostizame','donde puedo comprar el libro','donde puedo comprar rostizame','donde comprar el libro','donde comprar rostizame','donde consigo el libro','donde consigo rostizame','donde se consigue el libro','donde lo compro','donde lo venden','donde venden el libro','en que librerias se vende','en que librerias esta','donde puedo conseguir el libro','donde se puede comprar el libro')){lastTopic='';return 'Se vende en Rubén y en El Espejo.';}
 
