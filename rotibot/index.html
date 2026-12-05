@@ -188,6 +188,9 @@ function answer(raw){
  // FOMO
  if(has('fomo')){lastTopic='';return 'Es el miedo a perderte algo que probablemente tampoco disfrutarías. Las redes sociales hicieron de eso un modelo de negocios.';}
 
+ // Max Acosta Calatayud
+ if(has('quien es el chico que actuo en la presentacion','quien era el chico que actuo','quien es max acosta','quien es max','quien es el chico de la antena','quien era el chico de la antena','quien hizo la performance','quien hizo la performance en la presentacion','quien era el pibe de la antena','quien actuo en la presentacion','quien es max acosta calatayud','quien es el pibe de la antena')){lastTopic='';return 'Max Acosta Calatayud. Poeta, escritor, músico y gestor cultural argentino, nacido en Neuquén y radicado en Córdoba. Es conocido en el circuito cultural independiente cordobés por su trabajo multifacético. El de la antena. Con él no tuve problemas de conectividad.';}
+
  // Inspiración, temas y conceptos filosóficos
  if(has('como se relacionan los tres conceptos','como se relacionan esos tres conceptos','como se relacionan las tres ideas','que relacion tienen los tres conceptos','que relacion hay entre los tres conceptos')||(has('indisponibilidad')&&has('hiperhermetismo')&&has('interpasividad'))){lastTopic='';return 'Queremos que todo esté disponible, nos volvemos inaccesibles para los demás y delegamos nuestra propia experiencia. Soy un QR. Ustedes no tienen excusa.';}
  if(has('en que esta inspirado el libro','en que esta inspirado rostizame','que inspiro a la autora','de donde surge rostizame','en que se inspiro para escribir el libro','en que se inspiro la autora','que inspiro el libro','cual fue la inspiracion del libro')){lastTopic='';return 'En la decadencia de la experiencia humana. La autora se puso a observar cómo vivimos y, en vez de cerrar las redes sociales, abrió un documento de Word.';}
