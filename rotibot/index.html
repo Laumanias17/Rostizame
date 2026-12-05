@@ -188,6 +188,9 @@ function answer(raw){
  // FOMO
  if(has('fomo')){lastTopic='';return 'Es el miedo a perderte algo que probablemente tampoco disfrutarías. Las redes sociales hicieron de eso un modelo de negocios.';}
 
+ // Contratapa tercerizada
+ if(has('el libro no tiene contratapa','no tiene contratapa','por que no tiene contratapa','donde esta la contratapa','vos sos la contratapa','sos la contratapa','que paso con la contratapa','rostizame no tiene contratapa','por que el libro no tiene contratapa')){lastTopic='';return 'Tiene un QR. Tercerizaron la contratapa y ahora tengo que soportar tus preguntas.';}
+
  // Repregunta sobre termo
  if(has('por que termo','porque termo','por que me decis termo','por que soy termo','por que me llamas termo','por que me decis que soy termo','por que me tratas de termo','por que decis termo','porque me decis termo')){lastTopic='';return 'Porque defendés el libro con la misma convicción con la que yo acepté los términos y condiciones. Sin leer.';}
 
