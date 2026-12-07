@@ -52,4 +52,5 @@ document.querySelector('#accept').addEventListener('click',start);document.query
 document.querySelector('#feed').addEventListener('click',()=>{audioOn();if(!run||seed)return;if(hunger<13){M.textContent='Filemón todavía no tiene hambre.';return}seed={x:90,y:288};hunger=Math.max(0,hunger-34);score++;S.textContent=score;M.textContent='La semilla va hacia Filemón…';if(score>=13)setTimeout(()=>{if(run)victory()},520)});
 document.querySelector('#back').addEventListener('click',()=>{audioOn();if(!run)return;turtle=Math.max(2,turtle-25);hunger=Math.min(100,hunger+4);stepSound();M.textContent='La tortuga volvió a una posición segura.'});introDraw()})();
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8b6fc049700147deae6b248924f75b1d"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
